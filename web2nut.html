@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Got Talent Buttons</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding-top: 100px;
+    }
+    h1 {
+      margin-bottom: 50px;
+    }
+    button {
+      font-size: 24px;
+      font-weight: bold;
+      padding: 20px 40px;
+      margin: 20px;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .yes {
+      background-color: #28a745;
+      color: white;
+    }
+    .yes:hover {
+      background-color: #218838;
+    }
+    .no {
+      background-color: #dc3545;
+      color: white;
+    }
+    .no:hover {
+      background-color: #c82333;
+    }
+  </style>
+</head>
+<body>
+  <h1>Chọn đi nào 😎</h1>
+
+  <button class="yes" onclick="playYes()">Đồng ý ✅</button>
+  <button class="no" onclick="playNo()">Phản đối ❌</button>
+
+  <audio id="yesSound" src="https://www.myinstants.com/media/sounds/door-bell-ii.mp3"></audio>
+  <audio id="noSound" src="https://www.myinstants.com/media/sounds/wrong-answer-buzzer-6983.mp3"></audio>
+
+  <script>
+    function playYes() {
+      document.getElementById("yesSound").play();
+    }
+    function playNo() {
+      document.getElementById("noSound").play();
+    }
+  </script>
+</body>
+</html>
